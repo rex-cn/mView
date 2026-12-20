@@ -1,0 +1,22 @@
+# .NET build output
+**/bin/
+**/obj/
+
+# Test artifacts
+**/TestResults/
+**/*.trx
+**/coverage*.xml
+
+# IDE and user-specific files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local configuration overrides
+appsettings.*.local.json
